@@ -1,24 +1,23 @@
-body{
+body {
     background-color: seagreen;
     font-family: 'Trebuchet MS', sans-serif;
-    background-image: url("../image/image.png");
+    background-image: url('image.png');
     background-size: cover;
     color: white;
     font-weight: bold;
     text-align: center;
 }
 
-h1{
+h1 {
     color: goldenrod;
     /* text-align: center; */
 }
 
-#message-el{
+#message-el {
     font-style: italic;
-
 }
 
-button{
+button {
     color: #016f32;
     background-color: goldenrod;
     width: 150px;
@@ -29,5 +28,20 @@ button{
     border-radius: 2px;
     margin-bottom: 2px;
     margin-top: 2px;
-    
+
+    cursor: pointer;
+    outline: none;
+
+ /* This ensures the size change is smooth, not jerky */
+  transition: transform 0.1s ease-in-out;
+}
+
+/* Make it slightly larger when the mouse is over it */
+.animated-button:hover {
+  transform: scale(1.01);
+}
+
+/* Make it look "pushed" or even bigger when clicked */
+.animated-button:active {
+  transform: scale(1.05); /* Adjust to 0.95 if you want it to shrink instead */
 }
